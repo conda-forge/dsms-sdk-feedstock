@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: dsms-sdk
-  version: "5.0.2"
+  version: "5.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/dsms_sdk-${{ version }}.tar.gz
-  sha256: ff8a695e095a75e9a0ace4d01ffc4531bce4d7bfbb4c08b07fc5219e81538cff
+  sha256: 425f741ccc08a217100685b9ed74aa8511c46431dd74bf0603634b7c337dd287
   patches:
     - cache.patch
 
