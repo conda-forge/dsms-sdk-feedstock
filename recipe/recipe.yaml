@@ -38,6 +38,7 @@ requirements:
     - pydantic-settings
     - rdflib >=6,<7
     - requests
+    - semantic-schemas
 
 tests:
   - python:
