@@ -39,7 +39,6 @@ requirements:
     - rdflib >=6,<8
     - requests
     - semantic-schemas >=0.7
-    - lru-cache <1
 tests:
   - python:
       imports:
