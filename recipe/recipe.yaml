@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: dsms-sdk
-  version: "5.1.0"
+  version: "5.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/dsms_sdk-${{ version }}.tar.gz
-  sha256: 425f741ccc08a217100685b9ed74aa8511c46431dd74bf0603634b7c337dd287
+  sha256: 05dcffbecde12cee3c53093ceca2e2758d96b98fd4d2185d82222bd7d3a11d49
   patches:
     - cache.patch
 
@@ -25,21 +25,21 @@ requirements:
     - pip
     - setuptools
   run:
-    - oyaml ==1
+    - oyaml >=1
     - click >=8,<9
     - html5lib >=1,<2
     - python-dotenv
     - pyyaml >=6,<7
     - qrcode-artistic >=3,<4
-    - segno >=1.6,<1.7
+    - segno >=1.6,<2
     - python >=${{ python_min }}
-    - pandas >=2,<3
-    - pydantic >=2,<=2.11.7
-    - pydantic-settings
-    - rdflib >=6,<7
+    - pandas >=2,<4
+    - pydantic >=2,<3
+    - pydantic-settings >=2,<3
+    - rdflib >=6,<8
     - requests
-    - semantic-schemas
-
+    - semantic-schemas >=0.7
+    - lru-cache <1
 tests:
   - python:
       imports:
